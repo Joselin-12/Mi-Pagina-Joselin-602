@@ -1,0 +1,55 @@
+h1{
+    color:beige;
+}
+
+body{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: rgb(243, 196, 255);
+    margin: 0%;
+    line-height: 1.6;
+}
+
+header{
+    background-color:rgba(191, 0, 255, 0.614);
+    color:rgb(224, 245, 220);
+    text-align: center;
+    padding: 30px_20px;
+}
+
+nav{
+    background-color: rgba(205, 43, 226, 0.296);
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+color: rgb(224, 245, 220);
+text-decoration: none;
+margin: 15px;
+font-weight: bold;
+}
+
+nav a:hover{
+    color:rgba(0, 0, 0, 0.573);
+}
+
+section{
+    background-color:beige;
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 8px;
+}
+
+img{
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+footer{
+    background-color: rgb(127, 178, 255);
+    color: black;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
