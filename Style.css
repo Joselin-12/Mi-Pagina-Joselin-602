@@ -15,7 +15,7 @@ header{
     background-color:rgba(191, 0, 255, 0.614);
     color:rgb(224, 245, 220);
     text-align: center;
-    padding: 30px_20px;
+    padding: 30px 20px;
 }
 
 nav{
@@ -54,4 +54,345 @@ footer{
     text-align: center;
     padding: 10px;
     margin-top: 20px;
+}
+
+
+button{
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: rgb(0, 0, 0);
+    color: aliceblue;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transforma 0.1s, background-color 0.3s;
+}
+
+
+
+
+button {
+    background-color: black;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* efecto al pasar el mouse */
+button:hover {
+    background-color: #ff69b4;
+    transform: scale(1.1);
+}
+
+
+section {
+    transition: all 0.4s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.2);
+}
+
+body {
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.facebook {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #1877F2;
+    color: white;
+    font-size: 25px;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    box-shadow: 0px 5px 10px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.facebook:hover {
+    transform: scale(1.2);
+}
+
+img {
+    transition: 0.3s;
+    border-radius: 10px;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+
+body {
+    background: linear-gradient(135deg, #e0b3ff, #ffcce6);
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+
+
+section {
+    opacity: 1;
+    transition: 0.6s;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+body.dark {
+    background: #121212;
+    color: white;
+}
+
+body.dark section {
+    background-color: #1e1e1e;
+}
+
+#darkBtn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+}
+
+.top {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    padding: 10px;
+    border-radius: 50%;
+    background: black;
+    color: white;
+}
+
+button {
+    transition: 0.2s;
+}
+
+button:active {
+    transform: scale(0.9);
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    section {
+        width: 100%;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+
+    button {
+        width: 100%;
+        margin-top: 10px;
+    }
+}
+
+.acordeon {
+    width: 100%;
+    padding: 10px;
+    text-align: left;
+    border: none;
+    background: #ffb6c1;
+    cursor: pointer;
+    margin-top: 5px;
+    transition: 0.3s;
+}
+
+.acordeon:hover {
+    background: #ff69b4;
+}
+
+.panel {
+    display: none;
+    padding: 10px;
+    background: #fff;
+}
+
+
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+}
+
+.modal-content {
+    background: white;
+    margin: 10% auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 10px;
+}
+
+.cerrar {
+    float: right;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.carrusel img {
+    display: none;
+}
+
+.carrusel img.activo {
+    display: block;
+}
+
+
+.oculto {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease;
+}
+
+.mostrar {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+button {
+    background-color: black;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* efecto al pasar el mouse */
+button:hover {
+    background-color: #ff69b4;
+    transform: scale(1.1);
+}
+
+
+body {
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+}
+
+.modal-content {
+    background: white;
+    margin: 8% auto;
+    padding: 20px;
+    width: 80%;
+    max-width: 700px;
+    border-radius: 15px;
+    animation: aparecer 0.5s ease;
+}
+
+.cerrar {
+    float: right;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+@keyframes aparecer {
+    from {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.formulario input,
+.formulario textarea {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+}
+
+.formulario textarea {
+    resize: none;
+}
+
+.formulario button {
+    background: black;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.formulario button:hover {
+    background: #ff69b4;
+    transform: scale(1.03);
 }

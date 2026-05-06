@@ -1,6 +1,11 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <meta name="description" content="Página personal de Joselin, estudiante y creadora.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Mi primera pagina web</title>
@@ -12,12 +17,20 @@
     </header>
 
     <nav>
+      <button onclick="modoOscuro()" id="darkBtn">🌙</button>
       <a href="#sobre-mi">Sobre mí</a>
       <a href="#pec">Proyecto PEC</a>
+      <p id="Mensaje"></p>
     </nav>
 
     <section id="sobre-mi">
-      <h2>Sobre mí, Joselin  Paulina V.R</h2>
+      <h2>Sobre mí, Joselin  Paulina V.R </h2>
+
+      <p class="mini">✨ Estudiante, Creativa, Apasionada por aprender ✨</p>
+
+      <p id="mensajePersonal" style="display:none;"></p>
+      <button onclick="mostrarMensajePersonal()">Boton Personal</button> <br> <br>
+
       <img src="img/Trajeta_Digital_Joselin_602.png" alt="" width="250px" height="150px">
       
       <p>Holass, me llamo Joselin, tengo 18 años! 
@@ -27,16 +40,113 @@
     </section>
     <section id="pec">
         <h2>Sobre El Proyecto Pec</h2>
-        <p>El Proyecto Huellas: Cuidado animal y Salud Comuunitaria. 
-          Se trata sobre el cuidado hacia los perros y de intentar que no contaminen mucho.
+
+        <p id="mensaje" style="display:none;"></p>
+        <button onclick="mostrarMensaje()">Boton pec</button>
+        
+        <h3>El Proyecto Huellas: Cuidado animal y Salud Comuunitaria.</h3> 
+          <p>Se trata sobre el cuidado hacia los perros y de intentar que no contaminen mucho.
         Este proyecto tiene como objetivo reducir el abandono del peero y que los perros se esterilizen para asi no tener
       problemas de sobrepoblacion de perros.</p>
         <img src="img/Actividad_4_Banner_Joselin_602.png" alt="" width="250px" height="150px">
       </section>
 
-    <footer>
-      <p>2026 - Joselita Paulina Velasco Ramirez</p>
-    </footer>
+    
+  
+
+<a href="https://www.facebook.com/joselin.ramirez.894716?locale=es_LA" target="_blank" class="facebook">
+  <i class="fab fa-facebook-f"></i>
+</a>
+ 
+
+<section id="video-presentacion">
+
+  <h2>Mi Video de Presentación 🎬</h2>
+
+  <video controls autoplay muted loop width="100%">
+    <source src="videos/videoperros.mp4" type="video/mp4">
+  </video>
+
+</section>
+
+<section id="interactivo">
+  <h2>Centro Interactivo 🎮</h2>
+
+  <button onclick="cambiarTexto()">Cambiar mensaje</button>
+  <button onclick="cambiarColor()">Cambiar color</button>
+
+  <p id="texto">Hola, Dios los Bendiga 👋</p>
+</section>
+
+
+
+
+<button onclick="irArriba()" class="top">⬆️</button>
+
+<section id="faq">
+  <h2>Preguntas Frecuentes ❓</h2>
+
+  <button class="acordeon">¿Qué es el proyecto PEC?</button>
+  <div class="panel">
+    <p>Es un proyecto enfocado en ayudar a los perritos en situación de calle 🐶💖</p>
+  </div>
+
+  <button class="acordeon">¿Cómo puedo ayudar?</button>
+  <div class="panel">
+    <p>Puedes apoyar adoptando, donando alimento o compartiendo información 📢</p>
+  </div>
+
+  <button class="acordeon">¿Por qué es importante?</button>
+  <div class="panel">
+    <p>Porque ayuda a mejorar la vida de los animales y fomenta la empatía 🐾✨</p>
+  </div>
+
+</section>
+
+
+<section id="galeria">
+  <h2>Galería de Perritos 🐶</h2>
+
+  <div class="carrusel">
+    <img src="img/Perrito1.png" class="activo">
+    <img src="img/Perrito2.jpeg">
+    <img src="img/Atardecer2.jpeg">
+    <img src="img/Perrito4.jpg">
+  </div>
+
+  <button onclick="anterior()">⬅️</button>
+<button onclick="siguiente()">➡️</button>
+
+</section>
+
+<section id="sobre-mi" class="oculto"></section>
+<section id="contacto" class="oculto">
+
+  <h2>Contacto 💌</h2>
+
+  <form class="formulario">
+
+    <input type="text" placeholder="Tu nombre" required>
+
+    <input type="email" placeholder="Tu correo" required>
+
+    <textarea placeholder="Escribe tu mensaje..." rows="5"></textarea>
+
+    <button type="submit">Enviar ✨</button>
+
+  </form>
+
+</section>
+
+
+
+
+<footer>
+  <p>2026 - Joselita Paulina Velasco Ramirez</p>
+</footer>
+
+<script src="script.js"></script>
+
   </body>
 </html>
 
